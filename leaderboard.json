@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T10:36:58Z",
+  "generated_at_utc": "2026-12-16T06:21:36Z",
   "as_of_market_date": "2026-12-14",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -40,8 +40,8 @@
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 89524.32,
-      "pnl": -10475.68,
+      "equity": 89524.33,
+      "pnl": -10475.67,
       "ret": -0.1048,
       "trades": 55
     },
@@ -80,8 +80,8 @@
     {
       "name": "zaid",
       "label": "round 1 \u00b7 entrant",
-      "equity": 78444.32,
-      "pnl": -21555.68,
+      "equity": 78444.33,
+      "pnl": -21555.67,
       "ret": -0.2156,
       "trades": 213
     },
