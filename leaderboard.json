@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T19:14:40Z",
+  "generated_at_utc": "2026-12-25T23:44:41Z",
   "as_of_market_date": "2026-12-24",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -24,16 +24,16 @@
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 93826.55,
-      "pnl": -6173.45,
+      "equity": 93826.56,
+      "pnl": -6173.44,
       "ret": -0.0617,
       "trades": 57
     },
     {
       "name": "drawdown-momentum",
       "label": "house \u00b7 the bar to beat",
-      "equity": 93578.46,
-      "pnl": -6421.54,
+      "equity": 93578.47,
+      "pnl": -6421.53,
       "ret": -0.0642,
       "trades": 138
     },
@@ -51,13 +51,13 @@
       "equity": 91274.92,
       "pnl": -8725.08,
       "ret": -0.0873,
-      "trades": 13
+      "trades": 14
     },
     {
       "name": "harsimran",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87943.46,
-      "pnl": -12056.54,
+      "equity": 87943.48,
+      "pnl": -12056.52,
       "ret": -0.1206,
       "trades": 337
     },
@@ -80,16 +80,16 @@
     {
       "name": "zaid",
       "label": "round 1 \u00b7 entrant",
-      "equity": 78187.0,
-      "pnl": -21813.0,
+      "equity": 78187.01,
+      "pnl": -21812.99,
       "ret": -0.2181,
       "trades": 212
     },
     {
       "name": "mohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 72754.16,
-      "pnl": -27245.84,
+      "equity": 72754.17,
+      "pnl": -27245.83,
       "ret": -0.2725,
       "trades": 160
     },
